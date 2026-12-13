@@ -87,21 +87,7 @@
         <div id="empty" class="empty">✧ NOTHING HERE YET ✧<br><small>leave the first trace.</small></div>
       </section>
 
-      <section class="panel composer" id="new">
-        <div class="section-head"><h2>✦ LEAVE A TRACE ✦</h2><span class="tiny-code">POST EDITOR</span></div>
-        <form id="postForm">
-          <label for="title">ENTRY TITLE</label>
-          <input id="title" maxlength="80" placeholder="untitled_001">
-          <label for="body">YOUR THOUGHTS / DAILY LOG</label>
-          <textarea id="body" rows="5" placeholder="type something into the void..."></textarea>
-          <div class="two-fields">
-            <div><label for="photo">ATTACH IMAGE</label><input id="photo" type="file" accept="image/*"></div>
-            <div><label for="song">SONG URL</label><input id="song" type="url" placeholder="spotify / youtube link"></div>
-          </div>
-          <button type="submit">UPLOAD TO THE ARCHIVE ★</button>
-          <p class="storage-note">LOCAL SAVE // posts stay in this browser on this device.</p>
-        </form>
-      </section>
+
     </section>
 
     <aside class="right-column">
@@ -126,7 +112,7 @@
       </section>
       <section class="panel mini-links">
         <h2 class="panel-title">✦ WEB LINKS ✦</h2>
-        <a href="#new">↳ write a post</a>
+        <a href="admin.html">↳ admin login</a>
         <a href="#diary">↳ open archive</a>
         <a href="#music">↳ play soundtrack</a>
         <a href="#home">↳ back to top</a>
@@ -140,6 +126,6 @@
     <div>BEST VIEWED AFTER MIDNIGHT ★ <a href="#home">BACK TO TOP ↑</a></div>
   </footer>
 </main>
-<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="script.js"></script>
 </body>
 </html>

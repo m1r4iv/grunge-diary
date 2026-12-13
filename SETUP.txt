@@ -1,0 +1,11 @@
+DEAD PIXEL DIARY — ADMIN SETUP
+
+1. Create a Supabase project at https://supabase.com/
+2. Project Settings > API: copy Project URL and anon/public key. Put them in config.js. NEVER use service_role/secret key in browser code.
+3. Run supabase-setup.sql in Supabase SQL Editor.
+4. In Supabase Authentication, create your own email/password user.
+5. Disable public sign-ups so strangers cannot create accounts. Keep only your own admin account.
+6. Push every file in this folder to your GitHub repository.
+7. Admin URL: https://YOURNAME.github.io/YOURREPO/admin.html (GitHub Pages does not automatically route /admin to admin.html).
+
+Security note: sample policies allow any authenticated user to write. This is safe only while public sign-ups are disabled and you control the only account. For stricter security, restrict policies to your exact Supabase Auth user UUID. Never share your password or service_role key.
