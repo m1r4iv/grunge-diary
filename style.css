@@ -23,11 +23,11 @@ html {
 }
 
 body {
-    margin: 0;
-    background: #090609 url("https://images2.imgbox.com/86/40/c3YoSbvu_o.png") center top / cover fixed;
-    color: var(--white);
-    font-family: 'Orbitron', sans-serif;
-    font-size: 12px;
+    background-color: #080808;
+    background-image: url("./images/background.jpg");
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-size: cover;
 }
 
 body:before {
