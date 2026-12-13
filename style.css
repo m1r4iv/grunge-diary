@@ -8,14 +8,14 @@
 }
 
 :root {
-    --black: #080609;
-    --panel: rgba(12, 7, 10, .88);
-    --red: #8e001e;
-    --bright: #d0002c;
-    --wine: #3a0715;
-    --white: #f4eeee;
-    --grey: #a69a9e;
-    --line: #76142b;
+    --black: #080808;
+    --panel: rgba(12, 12, 12, .74);
+    --red: #474747;
+    --bright: #686868;
+    --wine: #202020;
+    --white: #f1f1f1;
+    --grey: #a0a0a0;
+    --line: #454545;
 }
 
 html {
@@ -23,7 +23,7 @@ html {
 }
 
 body {
-    background: #090609 url("./images/background.jpg") center top / cover fixed;
+    background: #080808 url("./images/background.jpg") center top / cover fixed;
 }
 
 body:before {
@@ -32,9 +32,9 @@ body:before {
     inset: 0;
     background: linear-gradient(
         90deg,
-        rgba(0, 0, 0, .68),
-        rgba(22, 0, 7, .55),
-        rgba(0, 0, 0, .68)
+        rgba(0, 0, 0, .42),
+        rgba(0, 0, 0, .32),
+        rgba(0, 0, 0, .42)
     );
     z-index: -1;
 }
@@ -50,8 +50,8 @@ a {
 }
 
 a:hover {
-    color: #ff1744;
-    text-shadow: 0 0 7px #c00;
+    color: #8b8b8b;
+    text-shadow: 0 0 7px #666666;
 }
 
 input,
@@ -71,9 +71,9 @@ button {
     margin: 18px auto 10px;
     padding: 12px 20px;
     text-align: center;
-    background: rgba(0, 0, 0, .5);
-    border: 1px solid #6c182c;
-    box-shadow: 0 0 15px #000, 0 0 7px #5a0019;
+    background: rgba(0, 0, 0, .38);
+    border: 1px solid #424242;
+    box-shadow: 0 0 15px #000, 0 0 7px #2d2d2d;
 }
 
 .logo-row {
@@ -87,21 +87,21 @@ button {
     font-size: clamp(24px, 5vw, 43px);
     font-weight: 900;
     letter-spacing: 5px;
-    text-shadow: 3px 3px #71001c, 0 0 12px #a00028;
+    text-shadow: 3px 3px #383838, 0 0 12px #505050;
 }
 
 .logo-text span {
-    color: #c5002c;
+    color: #626262;
 }
 
 .mini-star {
     font-size: 25px;
-    color: #dc173d;
+    color: #7a7a7a;
 }
 
 .subtitle {
     font: 10px 'Share Tech Mono', monospace;
-    color: #c39ca6;
+    color: #b0b0b0;
     letter-spacing: 2px;
     margin: 8px 0 15px;
 }
@@ -116,15 +116,15 @@ button {
 .nav a {
     min-width: 100px;
     padding: 9px 15px;
-    border: 1px solid #79152e;
-    background: rgba(81, 0, 22, .55);
+    border: 1px solid #474747;
+    background: rgba(35, 35, 35, .42);
     font-size: 10px;
     letter-spacing: 1px;
     box-shadow: 0 0 7px #000;
 }
 
 .nav a:hover {
-    background: #a00026;
+    background: #505050;
     color: #fff;
 }
 
@@ -153,8 +153,8 @@ main {
 
 .panel {
     background: var(--panel);
-    border: 1px solid #86162f;
-    box-shadow: 0 0 12px #000, inset 0 0 18px rgba(100, 0, 25, .13);
+    border: 1px solid #4e4e4e;
+    box-shadow: 0 0 12px #000, inset 0 0 18px rgba(180, 180, 180, .10);
     padding: 14px;
     margin-bottom: 13px;
     position: relative;
@@ -164,7 +164,7 @@ main {
     content: "";
     position: absolute;
     inset: 4px;
-    border: 1px dotted rgba(180, 30, 61, .25);
+    border: 1px dotted rgba(210, 210, 210, .20);
     pointer-events: none;
 }
 
@@ -172,11 +172,11 @@ main {
     text-align: center;
     font-size: 12px;
     letter-spacing: 1px;
-    color: #f0dce1;
+    color: #e6e6e6;
     margin: 2px 0 15px;
     padding-bottom: 10px;
-    border-bottom: 1px dashed #7a1a31;
-    text-shadow: 0 0 7px #a00025;
+    border-bottom: 1px dashed #4a4a4a;
+    text-shadow: 0 0 7px #505050;
 }
 
 
@@ -192,19 +192,19 @@ main {
     width: 95px;
     height: 95px;
     border-radius: 50%;
-    border: 3px double #c00032;
+    border: 3px double #606060;
     margin: 0 auto 8px;
     display: grid;
     place-items: center;
-    background: radial-gradient(circle, #4c0b20, #090609 70%);
+    background: radial-gradient(circle, #2c2c2c, #080808 70%);
     font: 40px Georgia, serif;
-    box-shadow: 0 0 13px #920024;
+    box-shadow: 0 0 13px #494949;
     position: relative;
 }
 
 .pfp span {
     font-size: 16px;
-    color: #f15a7a;
+    color: #a6a6a6;
     position: absolute;
     right: 5px;
     top: 8px;
@@ -215,15 +215,15 @@ main {
     width: 120px;
     height: 120px;
     object-fit: cover;
-    border: 2px solid #8c2944;
+    border: 2px solid #5a5a5a;
     border-radius: 50%;
     margin: 0 auto 8px;
-    box-shadow: 0 0 13px #920024;
+    box-shadow: 0 0 13px #494949;
 }
 
 .online {
     font: 10px 'Share Tech Mono', monospace;
-    color: #9be39c;
+    color: #bfbfbf;
 }
 
 .online i {
@@ -231,8 +231,8 @@ main {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #49e36b;
-    box-shadow: 0 0 6px #49e36b;
+    background: #969696;
+    box-shadow: 0 0 6px #969696;
     margin-right: 4px;
 }
 
@@ -244,7 +244,7 @@ main {
 
 .tiny-center {
     text-align: center;
-    color: #c4aeb5;
+    color: #b9b9b9;
     font: 10px/1.7 'Share Tech Mono', monospace;
 }
 
@@ -254,16 +254,16 @@ main {
 ======================================== */
 
 .status {
-    background: #200710;
-    border: 1px dashed #712039;
+    background: #141414;
+    border: 1px dashed #484848;
     padding: 8px;
     font: 10px 'Share Tech Mono', monospace;
-    color: #bfa9ae;
+    color: #b4b4b4;
     margin: 12px 0;
 }
 
 .status b {
-    color: #ed3157;
+    color: #8f8f8f;
 }
 
 .blinkies {
@@ -275,25 +275,25 @@ main {
 
 .blinkies span {
     font: 8px 'Share Tech Mono', monospace;
-    background: #990024;
+    background: #4c4c4c;
     color: white;
     padding: 5px 6px;
-    box-shadow: 0 0 5px #8e001e;
+    box-shadow: 0 0 5px #474747;
 }
 
 .currently {
     font: 10px/1.9 'Share Tech Mono', monospace;
-    color: #d4c3c7;
+    color: #cccccc;
 }
 
 .currently p {
     margin: 5px 0;
-    border-bottom: 1px dotted #46101e;
+    border-bottom: 1px dotted #2b2b2b;
     padding-bottom: 4px;
 }
 
 .currently b {
-    color: #e34a69;
+    color: #969696;
 }
 
 
@@ -316,12 +316,12 @@ main {
     color: #ddd;
     font: 9px 'Share Tech Mono', monospace;
     transform: rotate(-3deg);
-    background: #171217;
+    background: #141414;
 }
 
 .stamp.red {
-    background: #650019;
-    border-color: #e05b75;
+    background: #323232;
+    border-color: #9e9e9e;
     transform: rotate(3deg);
 }
 
@@ -351,10 +351,10 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px dashed #7d1b35;
+    border-bottom: 1px dashed #4c4c4c;
     padding-bottom: 10px;
     margin-bottom: 13px;
-    color: #f4cbd3;
+    color: #e0e0e0;
     font-size: 12px;
     letter-spacing: 1px;
 }
@@ -362,7 +362,7 @@ main {
 .tiny-code,
 .section-head > span {
     font: 10px 'Share Tech Mono', monospace;
-    color: #b67d8b;
+    color: #9a9a9a;
 }
 
 .welcome-content {
@@ -375,8 +375,8 @@ main {
 .welcome-symbol {
     font-size: 70px;
     text-align: center;
-    color: #a6002a;
-    text-shadow: 0 0 14px #c00;
+    color: #535353;
+    text-shadow: 0 0 14px #666666;
 }
 
 .welcome-content p {
@@ -385,15 +385,15 @@ main {
 }
 
 .welcome-content .red-text {
-    color: #ff526f;
+    color: #a8a8a8;
 }
 
 .under-construction {
     text-align: center;
-    border-top: 1px dashed #68172c;
+    border-top: 1px dashed #404040;
     margin-top: 12px;
     padding-top: 10px;
-    color: #f05b78;
+    color: #a6a6a6;
     font: 10px 'Share Tech Mono', monospace;
     letter-spacing: 1px;
 }
@@ -418,8 +418,8 @@ main {
 .diary-tools select,
 .composer input,
 .composer textarea {
-    background: #050406;
-    border: 1px solid #772038;
+    background: #050505;
+    border: 1px solid #4c4c4c;
     color: white;
     padding: 10px;
     font-size: 11px;
@@ -429,8 +429,8 @@ main {
 .diary-tools input:focus,
 .composer input:focus,
 .composer textarea:focus {
-    border-color: #f02d55;
-    box-shadow: 0 0 6px #8b0024;
+    border-color: #8e8e8e;
+    box-shadow: 0 0 6px #464646;
 }
 
 .diary-tools select {
@@ -443,32 +443,32 @@ main {
 ======================================== */
 
 .entry {
-    background: rgba(4, 3, 5, .75);
-    border: 1px solid #571225;
+    background: rgba(4, 4, 4, .62);
+    border: 1px solid #343434;
     padding: 13px;
     margin: 10px 0;
-    box-shadow: inset 0 0 12px #15040a;
+    box-shadow: inset 0 0 12px #0c0c0c;
 }
 
 .entry-meta {
     display: flex;
     justify-content: space-between;
-    color: #bb7384;
+    color: #979797;
     font: 10px 'Share Tech Mono', monospace;
-    border-bottom: 1px dotted #4a1020;
+    border-bottom: 1px dotted #2d2d2d;
     padding-bottom: 7px;
 }
 
 .entry h3 {
     font-size: 14px;
-    color: #ffb5c3;
+    color: #dadada;
     margin: 12px 0;
 }
 
 .entry-text {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
-    color: #f1e7e9;
+    color: #ececec;
     font: 12px/1.9 'Share Tech Mono', monospace;
 }
 
@@ -477,14 +477,14 @@ main {
     max-height: 380px;
     display: block;
     margin: 12px auto;
-    border: 1px solid #a0002a;
+    border: 1px solid #505050;
     filter: contrast(1.08) saturate(.75);
 }
 
 .entry a.song {
     display: inline-block;
-    color: #ff8ca3;
-    border: 1px solid #8e1b37;
+    color: #c6c6c6;
+    border: 1px solid #545454;
     padding: 8px 10px;
     margin-top: 10px;
     font: 10px 'Share Tech Mono', monospace;
@@ -494,27 +494,27 @@ main {
     float: right;
     background: none;
     border: 0;
-    color: #a65c70;
+    color: #818181;
     cursor: pointer;
     font: 10px 'Share Tech Mono', monospace;
 }
 
 .delete:hover {
-    color: #ff4569;
+    color: #a2a2a2;
 }
 
 .empty {
     text-align: center;
     padding: 25px;
-    color: #b96b80;
-    border: 1px dashed #5e172b;
+    color: #929292;
+    border: 1px dashed #3a3a3a;
     font-size: 11px;
     line-height: 2;
 }
 
 .empty small {
     font: 10px 'Share Tech Mono', monospace;
-    color: #977780;
+    color: #878787;
 }
 
 
@@ -529,7 +529,7 @@ main {
 
 .composer label {
     font: 10px 'Share Tech Mono', monospace;
-    color: #e98ca0;
+    color: #bababa;
     margin-top: 4px;
 }
 
@@ -555,9 +555,9 @@ main {
 }
 
 .composer button {
-    background: #8c0024;
+    background: #464646;
     color: white;
-    border: 1px solid #d52b52;
+    border: 1px solid #808080;
     padding: 11px;
     cursor: pointer;
     font-size: 11px;
@@ -566,13 +566,13 @@ main {
 }
 
 .composer button:hover {
-    background: #c00035;
-    box-shadow: 0 0 10px #900;
+    background: #606060;
+    box-shadow: 0 0 10px #4c4c4c;
 }
 
 .storage-note {
     text-align: center;
-    color: #8f6c76;
+    color: #7e7e7e;
     font: 9px 'Share Tech Mono', monospace;
 }
 
@@ -584,13 +584,13 @@ main {
 .clock {
     text-align: center;
     font: 23px 'Share Tech Mono', monospace;
-    color: #ff4669;
-    text-shadow: 0 0 9px #a00029;
+    color: #a2a2a2;
+    text-shadow: 0 0 9px #505050;
 }
 
 .date {
     text-align: center;
-    color: #c7a6ae;
+    color: #b6b6b6;
     font: 10px 'Share Tech Mono', monospace;
     margin-top: 8px;
 }
@@ -604,30 +604,30 @@ main {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background: #270713;
-    border: 1px dashed #a12c49;
+    background: #171717;
+    border: 1px dashed #666666;
     padding: 15px 5px;
     text-align: center;
-    color: #f1d8dd;
+    color: #e4e4e4;
     font-size: 12px;
     transform: rotate(-2deg);
 }
 
 .scrap-star {
     font-size: 25px;
-    color: #f04d71;
+    color: #9e9e9e;
 }
 
 .mini-links a {
     display: block;
     font: 10px 'Share Tech Mono', monospace;
     padding: 7px 4px;
-    border-bottom: 1px dotted #4d1222;
-    color: #d6b9c0;
+    border-bottom: 1px dotted #303030;
+    color: #c8c8c8;
 }
 
 .mini-links a:hover {
-    color: #ff335b;
+    color: #999999;
 }
 
 
@@ -636,14 +636,14 @@ main {
 ======================================== */
 
 footer {
-    border-top: 1px solid #64152a;
+    border-top: 1px solid #3c3c3c;
     margin: 22px 0 30px;
     padding: 13px 5px;
     display: flex;
     justify-content: space-between;
     gap: 10px;
     flex-wrap: wrap;
-    color: #a37a85;
+    color: #8e8e8e;
     font: 9px 'Share Tech Mono', monospace;
     letter-spacing: 1px;
 }
@@ -658,7 +658,7 @@ footer {
     top: 35%;
     font-size: 24px;
     line-height: 1.8;
-    color: #8e1734;
+    color: #525252;
     opacity: .5;
     z-index: -1;
 }
