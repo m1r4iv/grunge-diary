@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dead pixel diary ★</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="corner corner-left">✧<br>✦<br>✧</div>
+<div class="corner corner-right">✦<br>✧<br>✦</div>
+
+<header class="site-header">
+  <div class="logo-row">
+    <span class="mini-star">✦</span>
+    <div class="logo-text">DEAD PIXEL <span>DIARY</span></div>
+    <span class="mini-star">✦</span>
+  </div>
+  <div class="subtitle">PERSONAL WEBSPACE // EST. 2026 // YOU ARE NOT SUPPOSED TO BE HERE</div>
+  <nav class="nav">
+    <a href="#home">HOME</a><a href="#diary">DIARY</a><a href="#music">MUSIC</a><a href="#scrapbook">SCRAPBOOK</a><a href="#about">ABOUT</a>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="ticker"><span>★ WELCOME TO MY LITTLE CORNER OF THE INTERNET ★ NO RULES / NO FILTER / JUST STATIC ★ UPDATE YOURSELF ★</span></div>
+
+  <div class="columns">
+    <aside class="left-column">
+      <section class="panel profile-box" id="about">
+        <h2 class="panel-title">✦ WHO'S THERE? ✦</h2>
+        <div class="pfp-wrap">
+          <div class="pfp">M<span>✧</span></div>
+          <div class="online"><i></i> ONLINE (probably)</div>
+        </div>
+        <h3 class="username">YOUR NAME HERE</h3>
+        <p class="tiny-center">just another ghost on the internet.</p>
+        <div class="status">CURRENT STATUS: <b>existing...</b></div>
+        <div class="blinkies">
+          <span>NO SLEEP</span><span>LOUD MUSIC</span><span>404 MOOD</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">✦ CURRENTLY ✦</h2>
+        <div class="currently">
+          <p><b>FEELING:</b> undefined</p>
+          <p><b>LISTENING:</b> too loud</p>
+          <p><b>PLAYING:</b> something</p>
+          <p><b>THINKING:</b> ???</p>
+        </div>
+      </section>
+
+      <section class="panel stamp-panel">
+        <h2 class="panel-title">✦ STAMPS ✦</h2>
+        <div class="stamp-grid">
+          <span class="stamp">ANTI<br>SOCIAL</span><span class="stamp red">DARK<br>MATTER</span>
+          <span class="stamp red">I ♥<br>STATIC</span><span class="stamp">NO<br>FUTURE?</span>
+        </div>
+        <p class="tiny-center">collecting little pieces of nothing.</p>
+      </section>
+      <img class="deco small-deco" src="https://external-media.spacehey.net/media/s50FLJr-NwW6NQbMZ5EZWZFT6GEL04JXA_y6b5FBggj0=/https://emocowboy.neocities.org/home/graphics/blinkies/heavy%20metal.gif" alt="heavy metal blinkie">
+    </aside>
+
+    <section class="center-column">
+      <section class="panel welcome">
+        <div class="welcome-top"><span>WELCOME, STRANGER.</span><span class="tiny-code">[ SYS.001 ]</span></div>
+        <div class="welcome-content">
+          <div class="welcome-symbol">☠</div>
+          <div>
+            <p>This is my personal daily archive. A place for random thoughts, blurry pictures, songs on repeat, and whatever else I feel like leaving here.</p>
+            <p class="red-text">Don't expect it to make sense. It probably won't.</p>
+          </div>
+        </div>
+        <div class="under-construction">⚠ THIS WEBSITE IS ALWAYS UNDER CONSTRUCTION ⚠</div>
+      </section>
+
+      <section class="panel" id="diary">
+        <div class="section-head"><h2>✦ DAILY LOG ✦</h2><span id="postCount">00 ENTRIES</span></div>
+        <div class="diary-tools">
+          <input id="search" type="search" placeholder="SEARCH THE VOID...">
+          <select id="filter"><option value="all">ALL</option><option value="text">TEXT</option><option value="image">IMAGE</option><option value="music">MUSIC</option></select>
+        </div>
+        <div id="entries"></div>
+        <div id="empty" class="empty">✧ NOTHING HERE YET ✧<br><small>leave the first trace.</small></div>
+      </section>
+
+      <section class="panel composer" id="new">
+        <div class="section-head"><h2>✦ LEAVE A TRACE ✦</h2><span class="tiny-code">POST EDITOR</span></div>
+        <form id="postForm">
+          <label for="title">ENTRY TITLE</label>
+          <input id="title" maxlength="80" placeholder="untitled_001">
+          <label for="body">YOUR THOUGHTS / DAILY LOG</label>
+          <textarea id="body" rows="5" placeholder="type something into the void..."></textarea>
+          <div class="two-fields">
+            <div><label for="photo">ATTACH IMAGE</label><input id="photo" type="file" accept="image/*"></div>
+            <div><label for="song">SONG URL</label><input id="song" type="url" placeholder="spotify / youtube link"></div>
+          </div>
+          <button type="submit">UPLOAD TO THE ARCHIVE ★</button>
+          <p class="storage-note">LOCAL SAVE // posts stay in this browser on this device.</p>
+        </form>
+      </section>
+    </section>
+
+    <aside class="right-column">
+      <section class="panel date-panel">
+        <h2 class="panel-title">✦ DATE / TIME ✦</h2>
+        <div id="clock" class="clock">00:00:00</div>
+        <div id="date" class="date"></div>
+      </section>
+      <section class="panel" id="music">
+        <h2 class="panel-title">✦ SOUNDTRACK ✦</h2>
+        <p class="tiny-center">something to fill the silence.</p>
+        <iframe style="border-radius:0" src="https://open.spotify.com/embed/track/2F3DmoKQQA8nuVMMZagcMZ?utm_source=generator" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </section>
+      <section class="panel" id="scrapbook">
+        <h2 class="panel-title">✦ RANDOM THINGS ✦</h2>
+        <div class="scrap">
+          <span class="scrap-star">✧</span>
+          <p>KEEP YOUR<br>WEIRDNESS.</p>
+          <span class="scrap-star">✦</span>
+        </div>
+        <p class="tiny-center">a tiny corner for things I like.</p>
+      </section>
+      <section class="panel mini-links">
+        <h2 class="panel-title">✦ WEB LINKS ✦</h2>
+        <a href="#new">↳ write a post</a>
+        <a href="#diary">↳ open archive</a>
+        <a href="#music">↳ play soundtrack</a>
+        <a href="#home">↳ back to top</a>
+      </section>
+      <img class="deco skull" src="https://i.pinimg.com/originals/fd/b9/04/fdb904a449209df5f9525cdbf73b6789.gif" alt="decorative skull gif">
+    </aside>
+  </div>
+
+  <footer>
+    <div>© DEAD PIXEL DIARY // MADE WITH STATIC & BAD IDEAS</div>
+    <div>BEST VIEWED AFTER MIDNIGHT ★ <a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
