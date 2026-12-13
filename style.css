@@ -23,11 +23,7 @@ html {
 }
 
 body {
-    background-color: #080808;
-    background-image: url("./images/background.jpg");
-    background-repeat: repeat;
-    background-attachment: fixed;
-    background-size: cover;
+    background: #090609 url("./images/background.jpg") center top / cover fixed;
 }
 
 body:before {
