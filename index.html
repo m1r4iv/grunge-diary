@@ -7,7 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-</head>
+<style>/* TAG FILTERS */
+.tag-cloud,.entry-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.tag-chip{display:inline-block;background:#10070c;color:#f0a4b5;border:1px solid #8c2944;padding:5px 9px;font:11px 'Share Tech Mono',monospace;cursor:pointer}
+.tag-chip:hover,.tag-chip.active{background:#8c0024;color:#fff;border-color:#e34b70}
+</style></head>
 <body>
 <div class="corner corner-left">✧<br>✦<br>✧</div>
 <div class="corner corner-right">✦<br>✧<br>✦</div>
@@ -79,7 +83,7 @@
 
       <section class="panel" id="diary">
         <div class="section-head"><h2>✦ DAILY LOG ✦</h2><span id="postCount">00 ENTRIES</span></div>
-        <div class="diary-tools">
+        <div class="tag-browser panel"><h3 class="panel-title">✦ BROWSE BY TAG ✦</h3><div id="tagCloud" class="tag-cloud"><span class="tag-chip active" data-tag="">#ALL</span></div></div><div class="diary-tools">
           <input id="search" type="search" placeholder="SEARCH THE VOID...">
           <select id="filter"><option value="all">ALL</option><option value="text">TEXT</option><option value="image">IMAGE</option><option value="music">MUSIC</option></select>
         </div>
